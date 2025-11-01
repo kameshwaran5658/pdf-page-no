@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="corporate">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about PDF Page Number Inserter - a secure, free tool for adding custom page numbers to PDF documents.">
+    <meta name="theme-color" content="#0ea5e9">
+    <title>About - PDF Page Number Inserter</title>
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="assets/icon-192x192.png">
+    
+    <!-- DaisyUI + Tailwind CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@4.4.24/dist/full.min.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        .float-animation {
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .slide-in-up {
+            animation: slideInUp 0.6s ease-out;
+        }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    </style>
+</head>
+<body class="bg-base-200 min-h-screen">
+    
+    <!-- Navbar -->
+    <div class="navbar bg-base-100 shadow-lg sticky top-0 z-50">
+        <div class="navbar-start">
+            <a href="index.html" class="btn btn-ghost normal-case text-xl">
+                <i class="fas fa-file-pdf text-error"></i>
+                <span class="ml-2">PDF Page Number Inserter</span>
+            </a>
+        </div>
+        <div class="navbar-center hidden lg:flex">
+            <ul class="menu menu-horizontal px-1">
+                <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                <li><a href="about.html" class="active"><i class="fas fa-info-circle"></i> About</a></li>
+                <li><a href="help.html"><i class="fas fa-question-circle"></i> Help</a></li>
+            </ul>
+        </div>
+        <div class="navbar-end">
+            <label class="swap swap-rotate btn btn-ghost btn-circle">
+                <input type="checkbox" id="themeToggle"/>
+                <i class="fas fa-sun swap-on text-xl"></i>
+                <i class="fas fa-moon swap-off text-xl"></i>
+            </label>
+            <div class="dropdown dropdown-end lg:hidden">
+                <label tabindex="0" class="btn btn-ghost btn-circle">
+                    <i class="fas fa-bars text-xl"></i>
+                </label>
+                <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52">
+                    <li><a href="index.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> About</a></li>
+                    <li><a href="help.html"><i class="fas fa-question-circle"></i> Help</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="hero min-h-[40vh] bg-gradient-to-br from-primary/10 to-secondary/10">
+        <div class="hero-content text-center">
+            <div class="max-w-4xl slide-in-up">
+                <div class="float-animation inline-block mb-6">
+                    <i class="fas fa-info-circle text-8xl text-primary"></i>
+                </div>
+                <h1 class="text-5xl font-bold mb-4">About This Tool</h1>
+                <p class="text-xl text-base-content/70">
+                    A modern, secure, and user-friendly PDF page numbering solution
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container mx-auto px-4 py-12 max-w-6xl">
+        
+        <!-- What is This Tool Section -->
+        <div class="card bg-base-100 shadow-xl mb-8 animate__animated animate__fadeInUp">
+            <div class="card-body">
+                <h2 class="card-title text-3xl mb-4">
+                    <i class="fas fa-rocket text-primary"></i>
+                    What is PDF Page Number Inserter?
+                </h2>
+                <p class="text-lg text-base-content/80 leading-relaxed mb-4">
+                    PDF Page Number Inserter is a powerful, client-side web application designed to add custom page numbers 
+                    to your PDF documents without compromising your privacy. Unlike online services that upload your files 
+                    to remote servers, our tool processes everything locally in your browser using cutting-edge JavaScript libraries.
+                </p>
+                <div class="alert alert-info">
+                    <i class="fas fa-shield-alt text-2xl"></i>
+                    <div>
+                        <h3 class="font-bold">100% Privacy Guaranteed</h3>
+                        <div class="text-sm">Your files never leave your device. All processing happens in your browser.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Key Features Grid -->
+        <div class="mb-8">
+            <h2 class="text-3xl font-bold text-center mb-8">
+                <i class="fas fa-star text-warning"></i>
+                Key Features
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <div class="card bg-base-100 shadow-lg hover:shadow-2xl transition-all">
+                    <div class="card-body items-center text-center">
+                        <i class="fas fa-lock text-5xl text-success mb-4"></i>
+                        <h3 class="card-title">Secure & Private</h3>
+                        <p class="text-sm text-base-content/70">
+                            All processing happens locally in your browser. No file uploads, no server storage.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card bg-base-100 shadow-lg hover:shadow-2xl transition-all">
+                    <div class="card-body items-center text-center">
+                        <i class="fas fa-palette text-5xl text-primary mb-4"></i>
+                        <h3 class="card-title">Fully Customizable</h3>
+                        <p class="text-sm text-base-content/70">
+                            Choose position, font, size, color, and format. Support for Roman numerals and custom templates.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card bg-base-100 shadow-lg hover:shadow-2xl transition-all">
+                    <div class="card-body items-center text-center">
+                        <i class="fas fa-eye text-5xl text-secondary mb-4"></i>
+                        <h3 class="card-title">Live Preview</h3>
+                        <p class="text-sm text-base-content/70">
+                            See exactly how your page numbers will look before applying them to the entire document.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card bg-base-100 shadow-lg hover:shadow-2xl transition-all">
+                    <div class="card-body items-center text-center">
+                        <i class="fas fa-list-ol text-5xl text-accent mb-4"></i>
+                        <h3 class="card-title">Smart Numbering</h3>
+                        <p class="text-sm text-base-content/70">
+                            Apply numbers to all pages, odd/even pages, custom ranges, or split numbering with different styles.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card bg-base-100 shadow-lg hover:shadow-2xl transition-all">
+                    <div class="card-body items-center text-center">
+                        <i class="fas fa-mobile-alt text-5xl text-info mb-4"></i>
+                        <h3 class="card-title">Responsive Design</h3>
+                        <p class="text-sm text-base-content/70">
+                            Works perfectly on desktop, tablet, and mobile devices with a beautiful modern interface.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card bg-base-100 shadow-lg hover:shadow-2xl transition-all">
+                    <div class="card-body items-center text-center">
+                        <i class="fas fa-bolt text-5xl text-warning mb-4"></i>
+                        <h3 class="card-title">Lightning Fast</h3>
+                        <p class="text-sm text-base-content/70">
+                            No server delays. Process your PDFs instantly with optimized performance.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card bg-base-100 shadow-lg hover:shadow-2xl transition-all">
+                    <div class="card-body items-center text-center">
+                        <i class="fas fa-magic text-5xl text-primary mb-4"></i>
+                        <h3 class="card-title">Quick Presets</h3>
+                        <p class="text-sm text-base-content/70">
+                            One-click templates for Academic, Business, Book, and Legal documents with professional formatting.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card bg-base-100 shadow-lg hover:shadow-2xl transition-all">
+                    <div class="card-body items-center text-center">
+                        <i class="fas fa-keyboard text-5xl text-secondary mb-4"></i>
+                        <h3 class="card-title">Keyboard Shortcuts</h3>
+                        <p class="text-sm text-base-content/70">
+                            Power user features with Ctrl+O, Ctrl+S, Ctrl+Z, arrow keys and more for faster workflow.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card bg-base-100 shadow-lg hover:shadow-2xl transition-all">
+                    <div class="card-body items-center text-center">
+                        <i class="fas fa-undo text-5xl text-accent mb-4"></i>
+                        <h3 class="card-title">Undo/Redo</h3>
+                        <p class="text-sm text-base-content/70">
+                            Experiment freely with settings history. Undo and redo changes without re-uploading your PDF.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card bg-base-100 shadow-lg hover:shadow-2xl transition-all">
+                    <div class="card-body items-center text-center">
+                        <i class="fas fa-download text-5xl text-info mb-4"></i>
+                        <h3 class="card-title">PWA Support</h3>
+                        <p class="text-sm text-base-content/70">
+                            Install as a desktop or mobile app. Works offline with full functionality after first load.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card bg-base-100 shadow-lg hover:shadow-2xl transition-all">
+                    <div class="card-body items-center text-center">
+                        <i class="fas fa-graduation-cap text-5xl text-success mb-4"></i>
+                        <h3 class="card-title">Interactive Guide</h3>
+                        <p class="text-sm text-base-content/70">
+                            First-time walkthrough with tooltips and helpful hints to get you started quickly.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- What's New Section -->
+        <div class="card bg-gradient-to-br from-success/10 to-info/10 shadow-xl mb-8 animate__animated animate__fadeInUp">
+            <div class="card-body">
+                <h2 class="card-title text-3xl mb-4">
+                    <i class="fas fa-sparkles text-warning"></i>
+                    What's New in Version 2.0
+                </h2>
+                <p class="text-base-content/80 mb-4">
+                    We've added powerful new features to make your experience even better!
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="flex items-start gap-3">
+                        <div class="badge badge-success badge-lg">NEW</div>
+                        <div>
+                            <h4 class="font-bold text-lg">⚡ Quick Start Presets</h4>
+                            <p class="text-sm text-base-content/70">Apply professional templates instantly with one click. Choose from Academic, Business, Book, or Legal formats.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="badge badge-success badge-lg">NEW</div>
+                        <div>
+                            <h4 class="font-bold text-lg">⌨️ Keyboard Shortcuts</h4>
+                            <p class="text-sm text-base-content/70">Power user features with Ctrl+O, Ctrl+S, Ctrl+Z/Y, arrow keys, and Esc for faster workflow.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="badge badge-success badge-lg">NEW</div>
+                        <div>
+                            <h4 class="font-bold text-lg">↩️ Undo/Redo System</h4>
+                            <p class="text-sm text-base-content/70">Experiment freely! Try different settings and undo/redo changes without re-uploading your PDF.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="badge badge-success badge-lg">NEW</div>
+                        <div>
+                            <h4 class="font-bold text-lg">👁️ Preview Toggle</h4>
+                            <p class="text-sm text-base-content/70">Compare before and after with a simple toggle. See your page with and without numbers.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="badge badge-success badge-lg">NEW</div>
+                        <div>
+                            <h4 class="font-bold text-lg">📱 PWA Support</h4>
+                            <p class="text-sm text-base-content/70">Install as a desktop or mobile app. Works offline with full functionality!</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <div class="badge badge-success badge-lg">NEW</div>
+                        <div>
+                            <h4 class="font-bold text-lg">🎓 Interactive Tour</h4>
+                            <p class="text-sm text-base-content/70">First-time walkthrough guides you through all features with helpful tooltips.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Technology Stack -->
+        <div class="card bg-base-100 shadow-xl mb-8 animate__animated animate__fadeInUp">
+            <div class="card-body">
+                <h2 class="card-title text-3xl mb-4">
+                    <i class="fas fa-code text-secondary"></i>
+                    Technology Stack
+                </h2>
+                <p class="text-base-content/80 mb-4">
+                    Built with modern web technologies to ensure the best performance and user experience:
+                </p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="flex items-start gap-3 p-4 bg-base-200 rounded-lg">
+                        <i class="fas fa-file-code text-2xl text-primary"></i>
+                        <div>
+                            <h4 class="font-bold">PDF.js</h4>
+                            <p class="text-sm text-base-content/70">Mozilla's PDF rendering engine for accurate preview display</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 p-4 bg-base-200 rounded-lg">
+                        <i class="fas fa-file-pdf text-2xl text-error"></i>
+                        <div>
+                            <h4 class="font-bold">PDF-lib</h4>
+                            <p class="text-sm text-base-content/70">Powerful library for modifying PDF documents while preserving content</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 p-4 bg-base-200 rounded-lg">
+                        <i class="fas fa-paint-brush text-2xl text-secondary"></i>
+                        <div>
+                            <h4 class="font-bold">DaisyUI + Tailwind CSS</h4>
+                            <p class="text-sm text-base-content/70">Beautiful, responsive UI components with corporate theme</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3 p-4 bg-base-200 rounded-lg">
+                        <i class="fab fa-js text-2xl text-warning"></i>
+                        <div>
+                            <h4 class="font-bold">Pure JavaScript</h4>
+                            <p class="text-sm text-base-content/70">No framework dependencies, vanilla JS for maximum compatibility</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Why Choose This Tool -->
+        <div class="card bg-gradient-to-br from-primary/10 to-secondary/10 shadow-xl mb-8">
+            <div class="card-body">
+                <h2 class="card-title text-3xl mb-4">
+                    <i class="fas fa-check-circle text-success"></i>
+                    Why Choose This Tool?
+                </h2>
+                <div class="space-y-4">
+                    <div class="flex items-start gap-3">
+                        <i class="fas fa-shield-alt text-2xl text-success mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-lg">Privacy First</h4>
+                            <p class="text-base-content/80">
+                                Your sensitive documents remain on your device. No uploads, no tracking, no data collection.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <i class="fas fa-dollar-sign text-2xl text-primary mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-lg">Completely Free</h4>
+                            <p class="text-base-content/80">
+                                No subscriptions, no hidden fees, no limitations. Full featured and always free.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <i class="fas fa-wifi text-2xl text-info mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-lg">Works Offline</h4>
+                            <p class="text-base-content/80">
+                                Once loaded, the application works offline. Perfect for sensitive environments.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-3">
+                        <i class="fas fa-graduation-cap text-2xl text-accent mt-1"></i>
+                        <div>
+                            <h4 class="font-bold text-lg">Easy to Use</h4>
+                            <p class="text-base-content/80">
+                                Intuitive interface with live preview. No technical knowledge required.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Developer Section -->
+        <div class="card bg-base-100 shadow-xl">
+            <div class="card-body">
+                <h2 class="card-title text-3xl mb-4">
+                    <i class="fas fa-user-tie text-primary"></i>
+                    About the Developer
+                </h2>
+                <div class="flex flex-col md:flex-row gap-6 items-center">
+                    <div class="avatar placeholder">
+                        <div class="bg-gradient-to-br from-primary to-secondary text-neutral-content rounded-full w-32 h-32 ring ring-primary ring-offset-base-100 ring-offset-2">
+                            <span class="text-5xl font-bold">KB</span>
+                        </div>
+                    </div>
+                    <div class="flex-1">
+                        <h3 class="text-2xl font-bold mb-2">Kameshwaran B</h3>
+                        <p class="text-lg text-base-content/70 mb-3">
+                            <i class="fas fa-briefcase text-primary"></i> Full Stack Web Developer
+                        </p>
+                        <p class="text-base-content/80 mb-4">
+                            Computer Science Engineering graduate from Anna University with expertise in building 
+                            scalable web applications. Experienced in developing responsive interfaces, optimizing 
+                            performance, and implementing secure solutions. This PDF tool showcases the power of 
+                            client-side processing and modern web technologies.
+                        </p>
+                        <div class="flex gap-2 flex-wrap">
+                            <a href="mailto:Kameshwaranking5658@gmail.com" class="btn btn-primary btn-sm gap-2">
+                                <i class="fas fa-envelope"></i> Contact
+                            </a>
+                            <a href="https://github.com/kameshwaranking5658" target="_blank" class="btn btn-outline btn-sm gap-2">
+                                <i class="fab fa-github"></i> GitHub
+                            </a>
+                            <a href="https://linkedin.com/in/kameshwaran-b" target="_blank" class="btn btn-outline btn-sm gap-2">
+                                <i class="fab fa-linkedin"></i> LinkedIn
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="text-center mt-12">
+            <a href="index.html" class="btn btn-primary btn-lg gap-2">
+                <i class="fas fa-arrow-left"></i>
+                Back to Application
+            </a>
+            <a href="help.html" class="btn btn-outline btn-lg gap-2 ml-4">
+                <i class="fas fa-question-circle"></i>
+                View Help Guide
+            </a>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer footer-center p-10 bg-base-100 text-base-content mt-12">
+        <div>
+            <p class="font-bold text-lg">
+                <i class="fas fa-file-pdf text-error"></i>
+                PDF Page Number Inserter
+            </p>
+            <p>Developed by Kameshwaran B © 2025</p>
+            <p class="text-sm text-base-content/60">Built with ❤️ using modern web technologies</p>
+        </div>
+    </footer>
+
+    <script>
+        // Theme toggle
+        const themeToggle = document.getElementById('themeToggle');
+        const html = document.documentElement;
+        
+        // Load saved theme
+        const savedTheme = localStorage.getItem('theme') || 'corporate';
+        html.setAttribute('data-theme', savedTheme);
+        themeToggle.checked = savedTheme === 'business';
+        
+        themeToggle.addEventListener('change', function() {
+            const theme = this.checked ? 'business' : 'corporate';
+            html.setAttribute('data-theme', theme);
+            localStorage.setItem('theme', theme);
+        });
+    </script>
+
+</body>
+</html>

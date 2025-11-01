@@ -1,0 +1,21 @@
+INSTRUCTIONS TO ADD YOUR PROFILE IMAGE:
+==========================================
+
+Please save the professional photo you shared as:
+  profile.jpg
+
+In this folder:
+  c:\Users\KAMESH\Kameshwaranking5658 Dropbox\Kameshwaranking5658 Team Folder\PDF-PGNO\assets\
+
+The image will automatically appear in your portfolio section on the webpage!
+
+Recommended image specifications:
+- Format: JPG or PNG
+- Size: At least 500x500 pixels (square)
+- File name: profile.jpg (exactly as shown)
+
+The HTML already includes:
+- Rounded border with primary color ring
+- Hover zoom effect
+- Responsive sizing
+- Fallback to initials if image doesn't load

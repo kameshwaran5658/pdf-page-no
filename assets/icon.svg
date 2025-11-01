@@ -1,0 +1,22 @@
+<!-- Placeholder - Replace with actual PNG icons -->
+<!-- To create actual icons, use a tool like https://realfavicongenerator.net/ -->
+<!-- For now, use this SVG as reference -->
+
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <!-- Background -->
+  <rect width="512" height="512" fill="#0ea5e9" rx="80"/>
+  
+  <!-- PDF Document Icon -->
+  <path d="M 150 100 L 280 100 L 350 170 L 350 400 L 150 400 Z" fill="white" stroke="white" stroke-width="4"/>
+  <path d="M 280 100 L 280 170 L 350 170" fill="none" stroke="#0ea5e9" stroke-width="8"/>
+  
+  <!-- Page Number -->
+  <text x="250" y="320" font-family="Arial, sans-serif" font-size="80" font-weight="bold" fill="#0ea5e9" text-anchor="middle">
+    #
+  </text>
+  
+  <!-- Lines representing text -->
+  <line x1="180" y1="200" x2="320" y2="200" stroke="#0ea5e9" stroke-width="6"/>
+  <line x1="180" y1="230" x2="320" y2="230" stroke="#0ea5e9" stroke-width="6"/>
+  <line x1="180" y1="260" x2="280" y2="260" stroke="#0ea5e9" stroke-width="6"/>
+</svg>
